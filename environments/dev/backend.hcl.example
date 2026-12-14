@@ -1,0 +1,6 @@
+bucket         = "infra-platform-tfstate-<account-id>-us-east-1"
+key            = "environments/dev/terraform.tfstate"
+region         = "us-east-1"
+dynamodb_table = "infra-platform-tflock"
+encrypt        = true
+kms_key_id     = "arn:aws:kms:us-east-1:<account-id>:key/<key-id>"

@@ -1,0 +1,8 @@
+aws_region      = "us-east-1"
+project_name    = "infra-platform"
+vpc_cidr        = "10.10.0.0/16"
+container_image = "public.ecr.aws/nginx/nginx:stable"
+# alert_email         = "platform-alerts@example.com"
+# acm_certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/..."
+# enable_github_oidc  = true
+# github_repositories = ["my-org/my-app"]

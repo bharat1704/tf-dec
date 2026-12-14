@@ -1,0 +1,21 @@
+# Terraform local state and cache
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variable files with potentially sensitive values (keep *.tfvars.example tracked)
+*.tfvars
+!*.tfvars.example
+*.tfvars.json
+
+# Plan files
+*.tfplan
+tfplan*

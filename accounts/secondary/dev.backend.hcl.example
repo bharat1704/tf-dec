@@ -1,0 +1,5 @@
+bucket       = "infra-platform-tfstate-222222222222-us-west-2"
+key          = "accounts/secondary/dev/terraform.tfstate"
+region       = "us-west-2"
+encrypt      = true
+use_lockfile = true

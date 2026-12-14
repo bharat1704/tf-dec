@@ -1,0 +1,5 @@
+bucket       = "infra-platform-tfstate-111111111111-us-east-1"
+key          = "accounts/primary/prod/terraform.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true

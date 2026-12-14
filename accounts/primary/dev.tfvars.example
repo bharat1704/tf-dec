@@ -1,0 +1,8 @@
+aws_region      = "us-east-1"
+project_name    = "infra-platform"
+vpc_cidr        = "10.10.0.0/16"
+container_image = "public.ecr.aws/nginx/nginx:stable"
+# Set assume_role_arn only when using hub-and-spoke cross-account IAM instead of per-account OIDC:
+# assume_role_arn     = "arn:aws:iam::111111111111:role/terraform-deploy-role"
+# enable_github_oidc  = true
+# github_repositories = ["my-org/my-repo"]

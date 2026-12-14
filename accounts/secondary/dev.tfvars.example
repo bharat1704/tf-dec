@@ -1,0 +1,6 @@
+aws_region      = "us-west-2"
+project_name    = "infra-platform"
+vpc_cidr        = "10.30.0.0/16"
+container_image = "public.ecr.aws/nginx/nginx:stable"
+# For hub-and-spoke cross-account deployment from a central CI/CD account:
+# assume_role_arn = "arn:aws:iam::222222222222:role/terraform-deploy-role"
