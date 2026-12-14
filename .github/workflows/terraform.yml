@@ -132,7 +132,7 @@ jobs:
           fi
           terraform -chdir="environments/${TARGET_ENV}" plan -no-color $VAR_FILE_FLAG -out=tfplan | tee /tmp/plan.txt
 
-      - name: Comment Plan on Pull Request here as well
+      - name: Comment Plan on Pull Request here as well 2nd time
         if: github.event_name == 'pull_request'
         uses: actions/github-script@v7
         with:
